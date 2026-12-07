@@ -67,7 +67,7 @@ These observations are taken directly from the dashboard as displayed:
 ```text
 Super_Store_Dashboard/
 │
-├── assets/
+├── output/
 │   └── superstore-dashboard-output.webp
 │
 ├── dashboard_canvas/
