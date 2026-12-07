@@ -16,7 +16,7 @@ To analyze Superstore business performance through sales, profit, product catego
 
 ## Dashboard Preview
 
-![Superstore Power BI Dashboard](output/superstore-dashboard-output.webp)
+![Superstore Power BI Dashboard](output/superstore-dashboard-output(1).webp)
 
 ## Key Performance Indicators
 
